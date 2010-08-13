@@ -29,6 +29,7 @@ h1. للاطلاع على الكود
 اذا شغلت البرنامج من المصدر مباشرة فأنت تعرف اين هو الكود :)
 
 يمكن ايضا تصفح الكود "مباشرة على الموقع":http://github.com/hasenj/arabic-writer/
+او تحميل نسخة مضغوطة بصيغة "zip":http://github.com/hasenj/arabic-writer/zipball/master او "tar":http://github.com/hasenj/arabic-writer/tarball/master
 
 
 </div>
