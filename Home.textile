@@ -23,6 +23,12 @@
 
 صور دعائية:
 
+صورة البرنامج:
+
+!http://cloud.github.com/downloads/hasenj/arabic-writer/frshot.png!
+
+نتيجة البرنامج:
+
 !http://hasen.j.googlepages.com/frdemo.png!
 
 
