@@ -33,10 +33,10 @@ free_rassam.exe و free_rassam_eng.exe على التوالي.
 
 صورة البرنامج:
 
-<img src="http://cloud.github.com/downloads/hasenj/arabic-writer/fr_qt.png" width=600>
+<img src="http://cloud.github.com/downloads/hasenj/arabic-writer/fr_main.png" width=600>
 
 نتيجة البرنامج:
 
-<img src="http://cloud.github.com/downloads/hasenj/arabic-writer/frqtdemo.png" width=600>
+<img src="http://cloud.github.com/downloads/hasenj/arabic-writer/frdemo.png" width=600>
 
 </div>
