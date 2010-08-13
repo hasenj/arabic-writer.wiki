@@ -1,5 +1,5 @@
 <div style="font: bold 12pt arial; direction: rtl; text-align: right">
-!http://cloud.github.com/downloads/hasenj/arabic-writer/logo.png!
+!>http://cloud.github.com/downloads/hasenj/arabic-writer/logo.png!
 
 هذا المشروع هو مساهمتي في "مسابقة تصميم برنامج مفتوح المصدر و مجاني كبديل للرسام العربي":http://www.arabteam2000-forum.com/index.php?showtopic=198369 
 
@@ -28,7 +28,7 @@ free_rassam.exe و free_rassam_eng.exe على التوالي.
 
 صورة البرنامج:
 
-!http://cloud.github.com/downloads/hasenj/arabic-writer/frshot_small.png!
+<img src="http://cloud.github.com/downloads/hasenj/arabic-writer/frshot.png" width=600>
 
 نتيجة البرنامج:
 
