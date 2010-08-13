@@ -7,7 +7,7 @@
 
 يمكن ايضا تصفح الكود من الموقع "مباشرة على الموقع":http://github.com/hasenj/arabic-writer/
 
-اذا كنت تملك كلا من git, python, wxPython فيمكنك تجربة المشروع مباشرة من سطر الاوامر بسحبه اولا ثم تشغيله
+اذا كنت تملك كلا من git, python, PyQt4 فيمكنك تجربة المشروع مباشرة من سطر الاوامر بسحبه اولا ثم تشغيله
 <div style="direction:ltr; text-align: left; margin-left: 20%; line-height: 1">
 <pre>
 > git clone git://github.com/hasenj/arabic-writer.git
@@ -21,7 +21,7 @@
 
 لمن لا يملك بايثون او ليس له باع في البرمجة و يحب فقط تجربة المشروع, ساحاول باذن الله من فترة لفترة ان احول البرنامج الى تطبيق يعمل على الوندوز مباشرة, 
 
-"لتحميل اخر نسخة من التطبيق":http://cloud.github.com/downloads/hasenj/arabic-writer/free_ressam.7z  30/6/2009 1:12 AM
+"لتحميل اخر نسخة من التطبيق من موقع source forge": https://sourceforge.net/projects/free-ressam/files/
 
 عبارة عن مجلد يحتوي بداخله على اصدار عربي و انكليزي من البرنامج, 
 free_rassam.exe و free_rassam_eng.exe على التوالي.
@@ -30,12 +30,10 @@ free_rassam.exe و free_rassam_eng.exe على التوالي.
 
 صورة البرنامج:
 
-<img src="http://cloud.github.com/downloads/hasenj/arabic-writer/frshot.png" width=600>
+<img src="http://cloud.github.com/downloads/hasenj/arabic-writer/fr_qt.png" width=600>
 
 نتيجة البرنامج:
 
-!http://hasen.j.googlepages.com/frdemo.png!
-
-!http://cloud.github.com/downloads/hasenj/arabic-writer/fr-scribus.PNG!
+<img src="http://cloud.github.com/downloads/hasenj/arabic-writer/frqtdemo.png" width=600>
 
 </div>
