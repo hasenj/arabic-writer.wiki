@@ -5,14 +5,14 @@
 
 اذا كنت تملك كلا من git, python, wxPython فيمكنك تجربة المشروع مباشرة من سطر الاوامر بسحبه اولا ثم تشغيله
 <div style="direction:ltr; text-align: left; margin-left: 30%">
-<code>
+<pre>
 > git clone git://github.com/hasenj/arabic-writer.git
 > cd arabic-writer
 > python free_rassam.py
 
 أو, لتشغيل النسخة الانكليزية
 > python free_rassam_english.py
-</code>
+</pre>
 </div>
 
 لمن لا يملك بايثون او ليس له باع في البرمجة و يحب فقط تجربة المشروع, ساحاول باذن الله من فترة لفترة ان احول البرنامج الى تطبيق يعمل على الوندوز مباشرة, 
