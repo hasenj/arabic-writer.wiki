@@ -6,4 +6,4 @@ This is written in python 2.5, using wxPython for gui
 
 The main module is gui.py (not main.py, despite the naming)
 
->python gui.py
+> $python gui.py
