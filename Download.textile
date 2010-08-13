@@ -1,0 +1,34 @@
+<div style="font: bold 12pt arial; direction: rtl; text-align: right">
+
+h2. مستخدمي وندوز
+
+لتحميل نسخة exe تعمل على وندوز من source forge، "اضغط هنا":https://sourceforge.net/projects/free-ressam/files/
+
+محتويات الملف المضغوط عبارة عن مجلد يحتوي بداخله على اصدار عربي و انكليزي من البرنامج, لا يحتاج تنصيب, فقط فك الضغط الى مكان ما
+
+هناك واجهة عربية, free_ressam.exe
+و واجهة انكليزية free_ressam_eng.exe
+
+h2. تشغيل البرنامج من الكود
+
+اذا كنت تملك كلا من git, python, PyQt4 فيمكنك تجربة المشروع مباشرة من سطر الاوامر بسحب الكود عن طريق git  ثم تشغيل البرنامج عن طريق مفسر بايثون
+<div style="direction:ltr; text-align: left; margin-left: 20%; line-height: 1">
+<pre>
+> git clone git://github.com/hasenj/arabic-writer.git
+> cd arabic-writer
+> python free_ressam.py
+
+أو, لتشغيل النسخة الانكليزية
+> python free_ressam_eng.py
+</pre>
+</div>
+
+h1. للاطلاع على الكود
+
+اذا حملت نسخة وندوز, هناك مجلد src يحتوي على السورس كود الخاص بالبرنامج.
+اذا شغلت البرنامج من المصدر مباشرة فأنت تعرف اين هو الكود :)
+
+يمكن ايضا تصفح الكود "مباشرة على الموقع":http://github.com/hasenj/arabic-writer/
+
+
+</div>
