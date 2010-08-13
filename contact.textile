@@ -1,0 +1,7 @@
+<div style="direction:rtl; text-align: right; font: bold 12pt Arial; margin: 3px 10px;">
+السلام عليكم و رحمة الله, انا حسن عارف, مطور المشروع. يمكن الاتصال بي عن طريق الايميل hasan.aljudy@gmail.com
+
+للابلاغ عن مشاكل او bugs في البرنامج يرجى استخدام "الـ Issues Tracker في هذا الموقع":http://github.com/hasenj/arabic-writer/issues
+
+
+</div>
