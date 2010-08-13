@@ -21,7 +21,7 @@
 
 لمن لا يملك بايثون او ليس له باع في البرمجة و يحب فقط تجربة المشروع, ساحاول باذن الله من فترة لفترة ان احول البرنامج الى تطبيق يعمل على الوندوز مباشرة, 
 
-"لتحميل اخر نسخة من التطبيق من موقع source forge": https://sourceforge.net/projects/free-ressam/files/
+"لتحميل اخر نسخة من التطبيق من موقع source forge":https://sourceforge.net/projects/free-ressam/files/
 
 عبارة عن مجلد يحتوي بداخله على اصدار عربي و انكليزي من البرنامج, 
 free_rassam.exe و free_rassam_eng.exe على التوالي.
