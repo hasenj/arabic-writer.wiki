@@ -5,6 +5,8 @@
 
 المشروع حر و مفتوح المصدر و مجاني, و مرخص بالاصدار الثاني من رخصة GPL
 
+يمكن ايضا تصفح الكود من الموقع "مباشرة على الموقع":http://github.com/hasenj/arabic-writer/
+
 اذا كنت تملك كلا من git, python, wxPython فيمكنك تجربة المشروع مباشرة من سطر الاوامر بسحبه اولا ثم تشغيله
 <div style="direction:ltr; text-align: left; margin-left: 20%; line-height: 1">
 <pre>
