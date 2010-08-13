@@ -6,7 +6,9 @@ This is written in python 2.5, using wxPython for gui
 
 The main module is gui.py (not main.py, despite the naming)
 
-> $python gui.py
+To run from the terminal:
+
+> python gui.py
 
 <div style="direction: rtl; text-align: right">
 لمن لا يملك بايثون او ليس له باع في البرمجة و يحب فقط تجربة المشروع, ساحاول باذن الله من فترة لفترة ان احول البرنامج الى تطبيق يعمل على الوندوز مباشرة, 
