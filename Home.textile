@@ -18,4 +18,8 @@ To run from the terminal:
 عبارة عن مجلد يحتوي بداخله العديد من الملفات, ملف البرنامج هو
 
 free_rassam.exe
+
+صورة دعائية:
+
+!http://hasen.j.googlepages.com/frdemo.png!
 </div>
