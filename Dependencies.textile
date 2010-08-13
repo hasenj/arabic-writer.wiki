@@ -1,0 +1,35 @@
+<div style="font: bold 12pt arial; direction: rtl; text-align: right">
+
+اذا كنت تريد سحب الكود عن طريق git و تشغيل المشروع من الكود مباشرة, تحتاج الى كل من:
+* git
+* Python 2.5
+* PyQt4
+
+
+ ملاحظة: بالنسبة لبايثون, فإنني اعمل على اصدار 2.5 و لم اجرب المشروع على اصدار آخر. اظن انه يجب ان يعمل على اصدار 2.6 ايضا بشكل عادي, لكن لا اعرف ان كان يعمل على سلسلة ‎3.x فما فوق, حيث لم اجربه على تلك المنصة.
+
+h2. توزيعات Linux المشابهة لاوبونتو Ubuntu
+
+يمكن تحميل هذه الادوات عن طريق apt-get
+بالنسبة لـ git فالحزمة المطلوبة هي git-core
+بالنسبة لبايثون, فهو ياتي منصب على النظام تلقائيا بحسب ما اظن,
+بالنسبة لـ PyQt4 فأظن ان الحزمة المطلوبة هي python-qt4
+
+<div style="direction:ltr; text-align: left; margin-left: 20%; line-height: 1">
+<pre>
+$sudo apt-get install python-qt4
+$sudo apt-get install git-core
+</pre>
+</div>
+
+h2. انظمة وندوز
+
+يمكن تحميل git بطريقتين, الأولى كجزء من cygwin, و هي طريقة لا افضلها شخصيا, بل افضل "توزيعة msysgit":http://code.google.com/p/msysgit/
+
+اما PyQt4 فيمكن الحصول عليه "من هنا":http://www.riverbankcomputing.co.uk/software/pyqt/download
+
+ابحث في تلك الصفحة عن Binary Packages و ابحث عن الاصدار المناسب لنسخة البايثون اللتي لديك.
+
+اما بايثون, ان لم تكن تملكها, "حمل الاصدار 2.5 من هنا":http://www.python.org/download/releases/2.5.4/
+
+</div>
