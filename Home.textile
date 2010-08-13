@@ -19,7 +19,10 @@ To run from the terminal:
 
 free_rassam.exe
 
-صورة دعائية:
+صور دعائية:
 
 !http://hasen.j.googlepages.com/frdemo.png!
+
+
+!http://cloud.github.com/downloads/hasenj/arabic-writer/fr-scribus.PNG!
 </div>
