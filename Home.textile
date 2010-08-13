@@ -21,7 +21,8 @@
 
 "لتحميل اخر نسخة من التطبيق":http://cloud.github.com/downloads/hasenj/arabic-writer/free_ressam.7z
 
-عبارة عن مجلد يحتوي بداخله على اصدار عربي و انكليزي من البرنامج, free_rassam.exe و free_rassam_eng.exe على التوالي.
+عبارة عن مجلد يحتوي بداخله على اصدار عربي و انكليزي من البرنامج, 
+free_rassam.exe و free_rassam_eng.exe على التوالي.
 
 صور دعائية:
 
