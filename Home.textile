@@ -10,10 +10,10 @@
 <pre>
 > git clone git://github.com/hasenj/arabic-writer.git
 > cd arabic-writer
-> python free_rassam.py
+> python free_ressam.py
 
 أو, لتشغيل النسخة الانكليزية
-> python free_rassam_eng.py
+> python free_ressam_eng.py
 </pre>
 </div>
 
