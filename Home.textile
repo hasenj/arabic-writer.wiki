@@ -13,7 +13,7 @@ To run from the terminal:
 <div style="direction: rtl; text-align: right">
 لمن لا يملك بايثون او ليس له باع في البرمجة و يحب فقط تجربة المشروع, ساحاول باذن الله من فترة لفترة ان احول البرنامج الى تطبيق يعمل على الوندوز مباشرة, 
 
-"لتحميل اخر نسخة من التطبيق":http://hasen.j.googlepages.com/free_rassam.7z
+"لتحميل اخر نسخة من التطبيق":http://hasen.j.googlepages.com/free_rassam.zip
 
 عبارة عن مجلد يحتوي بداخله العديد من الملفات, ملف البرنامج هو
 
