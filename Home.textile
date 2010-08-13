@@ -36,9 +36,6 @@ free_rassam.exe و free_rassam_eng.exe على التوالي.
 
 !http://hasen.j.googlepages.com/frdemo.png!
 
-
 !http://cloud.github.com/downloads/hasenj/arabic-writer/fr-scribus.PNG!
-
-!http://cloud.github.com/downloads/hasenj/arabic-writer/frfeats.png!
 
 </div>
