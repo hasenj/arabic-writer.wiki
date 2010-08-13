@@ -13,7 +13,7 @@
 > python free_rassam.py
 
 أو, لتشغيل النسخة الانكليزية
-> python free_rassam_english.py
+> python free_rassam_eng.py
 </pre>
 </div>
 
