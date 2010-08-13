@@ -8,9 +8,8 @@
 *‏ [[news|لمتابعة أخبار المشروع]]
 *‏ [[download|تحميل البرنامج]]
 
-صور دعائية:
-صورة البرنامج:
-<img src="http://cloud.github.com/downloads/hasenj/arabic-writer/fr_main.png" width=600>
-نتيجة البرنامج:
-<img src="http://cloud.github.com/downloads/hasenj/arabic-writer/frdemo.png" width=600>
+
+صورة للبرنامج:
+<img src="http://cloud.github.com/downloads/hasenj/arabic-writer/free_ressam.png" width=650>
+
 </div>
