@@ -1,21 +1,25 @@
-<div style="direction: rtl; text-align: right">
-مساهمتي في "مسابقة تصميم برنامج مفتوح المصدر و مجاني كبديل للرسام العربي":http://www.arabteam2000-forum.com/index.php?showtopic=198369 
+<div style="font: bold 12pt arial; direction: rtl; text-align: right">
+هذا المشروع هو مساهمتي في "مسابقة تصميم برنامج مفتوح المصدر و مجاني كبديل للرسام العربي":http://www.arabteam2000-forum.com/index.php?showtopic=198369 
+
+المشروع حر و مفتوح المصدر و مجاني, و مرخص بالاصدار الثاني من رخصة GPL
+
+اذا كنت تملك كلا من git, python, wxPython فيمكنك تجربة المشروع مباشرة من سطر الاوامر بسحبه اولا ثم تشغيله
+<div style="direction:ltr; text-align: left; margin-left: 30%">
+<pre>
+> git clone git://github.com/hasenj/arabic-writer.git
+> cd arabic-writer
+> python free_rassam.py
+
+أو, لتشغيل النسخة الانكليزية
+> python free_rassam_english.py
+</pre>
 </div>
 
-This is written in python 2.5, using wxPython for gui
-
-The main module is gui.py, to run from the terminal:
-
-> python gui.py
-
-<div style="direction: rtl; text-align: right">
 لمن لا يملك بايثون او ليس له باع في البرمجة و يحب فقط تجربة المشروع, ساحاول باذن الله من فترة لفترة ان احول البرنامج الى تطبيق يعمل على الوندوز مباشرة, 
 
-"لتحميل اخر نسخة من التطبيق":http://hasen.j.googlepages.com/free_rassam.zip
+"لتحميل اخر نسخة من التطبيق":http://hasen.j.googlepages.com/free_rassam.7z
 
-عبارة عن مجلد يحتوي بداخله العديد من الملفات, ملف البرنامج هو
-
-free_rassam.exe
+عبارة عن مجلد يحتوي بداخله على اصدار عربي و انكليزي من البرنامج, free_rassam.exe و free_rassam_eng.exe على التوالي.
 
 صور دعائية:
 
