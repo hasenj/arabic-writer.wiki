@@ -2,12 +2,8 @@
 
 http://www.arabteam2000-forum.com/index.php?showtopic=198369
 
-يحتاج الى
-Python 2.5
-wxPython
+This is written in python 2.5, using wxPython for gui
 
-الملف الرئيسي هو
-gui.py
+The main module is gui.py (not main.py, despite the naming)
 
-تشغيله ببساطة:
 >python gui.py
