@@ -1,1 +1,13 @@
-Welcome to the arabic-writer wiki!
+مساهمتي في مسابقة تصميم برنامج حر بديل للرسام العربي
+
+http://www.arabteam2000-forum.com/index.php?showtopic=198369
+
+يحتاج الى
+Python 2.5
+wxPython
+
+الملف الرئيسي هو
+gui.py
+
+تشغيله ببساطة:
+>python gui.py
