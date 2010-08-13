@@ -19,7 +19,7 @@
 
 لمن لا يملك بايثون او ليس له باع في البرمجة و يحب فقط تجربة المشروع, ساحاول باذن الله من فترة لفترة ان احول البرنامج الى تطبيق يعمل على الوندوز مباشرة, 
 
-"لتحميل اخر نسخة من التطبيق":http://cloud.github.com/downloads/hasenj/arabic-writer/free_ressam.7z
+"لتحميل اخر نسخة من التطبيق":http://cloud.github.com/downloads/hasenj/arabic-writer/free_ressam.7z  30/6/2009 1:12 AM
 
 عبارة عن مجلد يحتوي بداخله على اصدار عربي و انكليزي من البرنامج, 
 free_rassam.exe و free_rassam_eng.exe على التوالي.
@@ -36,4 +36,7 @@ free_rassam.exe و free_rassam_eng.exe على التوالي.
 
 
 !http://cloud.github.com/downloads/hasenj/arabic-writer/fr-scribus.PNG!
+
+!http://hasen.j.googlepages.com/frfeats.png!
+
 </div>
