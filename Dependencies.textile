@@ -15,9 +15,8 @@ h2. توزيعات Linux المشابهة لاوبونتو Ubuntu
 بالنسبة لبايثون, فهو ياتي منصب على النظام تلقائيا بحسب ما اظن,
 بالنسبة لـ PyQt4 فأظن ان الحزمة المطلوبة هي python-qt4
 
-<div style="direction:ltr; text-align: left; margin-left: 20%; line-height: 1">
-<pre><code>$sudo apt-get install python-qt4
-$sudo apt-get install git-core</code></pre></div>
+bc{ direction: ltr; text-align: left }. $ sudo apt-get install python-qt4
+$ sudo apt-get install git-core
 
 h2. انظمة وندوز
 
