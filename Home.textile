@@ -1,6 +1,4 @@
-مساهمتي في مسابقة تصميم برنامج حر بديل للرسام العربي
-
-[[http://www.arabteam2000-forum.com/index.php?showtopic=198369]]
+مساهمتي في "مسابقة تصميم برنامج حر بديل للرسام العربي":http://www.arabteam2000-forum.com/index.php?showtopic=198369 
 
 This is written in python 2.5, using wxPython for gui
 
@@ -9,7 +7,8 @@ The main module is gui.py (not main.py, despite the naming)
 > $python gui.py
 
 لمن لا يملك بايثون او ليس له مجال في البرمجة و يحب فقط تجربة المشروع, ساحاول باذن الله من فترة لفترة ان احول البرنامج تطبيق يعمل على الوندوز مباشرة, 
-[[http://cloud.github.com/downloads/hasenj/arabic-writer/latest_build.zip]]
+"للتحميل من هنا":http://cloud.github.com/downloads/hasenj/arabic-writer/latest_build.zip
 
 عبارة عن مجلد يحتوي بداخله العديد من الملفات, ملف البرنامج هو
+
 free_rassam.exe
