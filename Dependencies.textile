@@ -5,7 +5,7 @@
 * Python 2.5
 * PyQt4
 
-<p style="font: normal 10pt tahoma">
+<p style="font: normal 10pt arial">
  ملاحظة: بالنسبة لبايثون, فإنني اعمل على اصدار 2.5 و لم اجرب المشروع على اصدار آخر. اظن انه يجب ان يعمل على اصدار 2.6 ايضا بشكل عادي, لكن لا اعرف ان كان يعمل على سلسلة ‎3.x فما فوق, حيث لم اجربه على تلك المنصة.</p>
 
 h2. توزيعات Linux المشابهة لاوبونتو Ubuntu
@@ -16,11 +16,8 @@ h2. توزيعات Linux المشابهة لاوبونتو Ubuntu
 بالنسبة لـ PyQt4 فأظن ان الحزمة المطلوبة هي python-qt4
 
 <div style="direction:ltr; text-align: left; margin-left: 20%; line-height: 1">
-<pre>
-$sudo apt-get install python-qt4
-$sudo apt-get install git-core
-</pre>
-</div>
+<pre><code>$sudo apt-get install python-qt4
+$sudo apt-get install git-core</code></pre></div>
 
 h2. انظمة وندوز
 
