@@ -9,19 +9,32 @@ h1. مستخدمي وندوز
 هناك واجهة عربية, free_ressam.exe
 و واجهة انكليزية free_ressam_eng.exe
 
+h1. مستخدمي لينوكس
+
+مستخدمي لينوكس يستطيعون تشغيل البرنامج من الكود مباشرة, في الوقت الحالي لا توجد حزمة للبرنامج مثل الحزمة الخاصة بويندوز.
+
+لتشغيل الكود و تحميل الحزم المطلوبة نفذ الاوامر التالية:
+
+bc{ direction: ltr; text-align: left }.  $ sudo apt-get install python-qt4
+ $ sudo apt-get install git-core
+ $ git clone git://github.com/hasenj/arabic-writer.git
+ $ cd arabic-writer
+ $ python free_ressam.py
+
+
 h1. تشغيل البرنامج من الكود
 
 اذا كنت تملك كلا من git, python, PyQt4 فيمكنك تجربة المشروع مباشرة من سطر الاوامر بسحب الكود عن طريق git  ثم تشغيل البرنامج عن طريق مفسر بايثون
 
-<div style="direction:ltr; text-align: left; margin-left: 20%; line-height: 1"><pre><code>> git clone git://github.com/hasenj/arabic-writer.git
-> cd arabic-writer
-> python free_ressam.py
+bc{ direction: ltr; text-align: left }.  $ git clone git://github.com/hasenj/arabic-writer.git
+ $ cd arabic-writer
+ $ python free_ressam.py
 
 أو, لتشغيل النسخة الانكليزية
-> python free_ressam_eng.py</code></pre></div>
+
+bc{ direction: ltr; text-align: left }.  $ python free_ressam_eng.py
 
 اذا لم تكن تملك الحزم المطلوبة، [[dependencies|اضغط هنا للاطلاع على كيفية الحصول عليها]]
-
 
 h1. للاطلاع على الكود
 
