@@ -9,13 +9,3 @@ The main module is gui.py (not main.py, despite the naming)
 To run from the terminal:
 
 > python gui.py
-
-<div style="direction: rtl; text-align: right">
-لمن لا يملك بايثون او ليس له باع في البرمجة و يحب فقط تجربة المشروع, ساحاول باذن الله من فترة لفترة ان احول البرنامج الى تطبيق يعمل على الوندوز مباشرة, 
-
-"لتحميل اخر نسخة من التطبيق":http://hasen.j.googlepages.com/free_rassam_latest_build.zip
-
-عبارة عن مجلد يحتوي بداخله العديد من الملفات, ملف البرنامج هو
-
-free_rassam.exe
-</div>
