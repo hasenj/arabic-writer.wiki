@@ -1,11 +1,11 @@
 <div style="font: bold 12pt arial; direction: rtl; text-align: right">
 !http://cloud.github.com/downloads/hasenj/arabic-writer/logo.png!
 
+لمتابعة آخر الأخبار: "صفحة الاخبار":news
+
 هذا المشروع هو مساهمتي في "مسابقة تصميم برنامج مفتوح المصدر و مجاني كبديل للرسام العربي":http://www.arabteam2000-forum.com/index.php?showtopic=198369 
 
 المشروع حر و مفتوح المصدر و مجاني, و مرخص بالاصدار الثاني من رخصة GPL
-
-يمكن ايضا تصفح الكود من الموقع "مباشرة على الموقع":http://github.com/hasenj/arabic-writer/
 
 اذا كنت تملك كلا من git, python, PyQt4 فيمكنك تجربة المشروع مباشرة من سطر الاوامر بسحبه اولا ثم تشغيله
 <div style="direction:ltr; text-align: left; margin-left: 20%; line-height: 1">
@@ -18,6 +18,8 @@
 > python free_ressam_eng.py
 </pre>
 </div>
+
+يمكن ايضا تصفح الكود من الموقع "مباشرة على الموقع":http://github.com/hasenj/arabic-writer/
 
 لمن لا يملك بايثون او ليس له باع في البرمجة و يحب فقط تجربة المشروع, ساحاول باذن الله من فترة لفترة ان احول البرنامج الى تطبيق يعمل على الوندوز مباشرة, 
 
