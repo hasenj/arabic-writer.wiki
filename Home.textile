@@ -11,7 +11,7 @@ The main module is gui.py (not main.py, despite the naming)
 <div style="direction: rtl; text-align: right">
 لمن لا يملك بايثون او ليس له باع في البرمجة و يحب فقط تجربة المشروع, ساحاول باذن الله من فترة لفترة ان احول البرنامج الى تطبيق يعمل على الوندوز مباشرة, 
 
-لتحميل اخر نسخة من التطبيق":http://cloud.github.com/downloads/hasenj/arabic-writer/latest_build.zip
+"لتحميل اخر نسخة من التطبيق":http://cloud.github.com/downloads/hasenj/arabic-writer/latest_build.zip
 
 عبارة عن مجلد يحتوي بداخله العديد من الملفات, ملف البرنامج هو
 
