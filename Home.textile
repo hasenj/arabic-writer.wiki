@@ -1,42 +1,16 @@
 <div style="font: bold 12pt arial; direction: rtl; text-align: right">
 !http://cloud.github.com/downloads/hasenj/arabic-writer/logo.png!
 
-لمتابعة آخر الأخبار: [[news|صفحة الأخبار]]
-
 الرسام الحر هو أداة لمساعدة المصممين على الكتابة باللغة العربية في البرامج اللتي لا تدعم رسم الكتابة العربية بشكل صحيح.
 
 المشروع حر و مفتوح المصدر و مجاني, و مرخص بالاصدار الثاني من رخصة GPL
 
-اذا كنت تملك كلا من git, python, PyQt4 فيمكنك تجربة المشروع مباشرة من سطر الاوامر بسحبه اولا ثم تشغيله
-<div style="direction:ltr; text-align: left; margin-left: 20%; line-height: 1">
-<pre>
-> git clone git://github.com/hasenj/arabic-writer.git
-> cd arabic-writer
-> python free_ressam.py
-
-أو, لتشغيل النسخة الانكليزية
-> python free_ressam_eng.py
-</pre>
-</div>
-
-يمكن ايضا تصفح الكود "مباشرة على الموقع":http://github.com/hasenj/arabic-writer/
-
-لمن لا يملك بايثون او ليس له باع في البرمجة و يحب فقط تجربة المشروع, ساحاول باذن الله من فترة لفترة ان احول البرنامج الى تطبيق يعمل على الوندوز مباشرة, 
-
-"لتحميل اخر نسخة من التطبيق من موقع source forge":https://sourceforge.net/projects/free-ressam/files/
-
-عبارة عن مجلد يحتوي بداخله على اصدار عربي و انكليزي من البرنامج, 
-
-free_rassam.exe و free_rassam_eng.exe على التوالي.
+*‏ [[news|لمتابعة أخبار المشروع]]
+*‏ [[download|تحميل البرنامج]]
 
 صور دعائية:
-
 صورة البرنامج:
-
 <img src="http://cloud.github.com/downloads/hasenj/arabic-writer/fr_main.png" width=600>
-
 نتيجة البرنامج:
-
 <img src="http://cloud.github.com/downloads/hasenj/arabic-writer/frdemo.png" width=600>
-
 </div>
